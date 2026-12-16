@@ -8,6 +8,8 @@ Choose which apps go through the VPN — everything else connects directly at fu
 <p align="center">
 <a href="https://github.com/sirsabeti/VRocket/releases/latest/download/VRocket.exe"><b>⬇️ Download the latest version (VRocket.exe)</b></a>
 &nbsp;·&nbsp;
+<a href="https://chromewebstore.google.com/detail/opdlmmpldpmmijbephineniijjaohjon">🧩 Chrome extension</a>
+&nbsp;·&nbsp;
 <a href="https://t.me/sir2vpnbot">🛒 Buy a config</a>
 &nbsp;·&nbsp;
 <a href="https://t.me/vRocketvpn">📢 Telegram channel</a>
@@ -66,6 +68,17 @@ Think of it as Proxifier — simpler, bilingual (English/Persian), with built-in
 4. Click **Connect**. Done! 🎉
 
 When you close the window, VRocket keeps running next to the Windows clock — click its icon to open it again.
+
+## 🧩 Chrome extension
+
+**[Add VRocket to Chrome](https://chromewebstore.google.com/detail/opdlmmpldpmmijbephineniijjaohjon)** — choose, site by site, whether a website opens through the VPN or directly, right from the toolbar.
+
+- One click per site: **VPN**, **Direct** or **Auto** (subdomains follow).
+- Modes: all sites via VPN, selected sites only, or off. `.ir` and banking sites stay direct.
+- Connect, disconnect and switch configs without opening the app.
+- The browser needs **no admin rights and no TUN mode**.
+
+Setup: open VRocket (version 5.4.1 or newer) → click the extension icon → **Pair with VRocket** → click **Allow** in the VRocket window.
 
 ## ❓ FAQ
 
@@ -136,7 +149,7 @@ From Windows **Settings › Apps**, or **Uninstall** in VRocket's settings. All 
 
 **فیلترشکن برنامه‌محور برای ویندوز** — خودت انتخاب کن کدام برنامه‌ها از VPN رد شوند و بقیه مستقیم و با سرعت کامل وصل شوند.
 
-**[⬇️ دانلود آخرین نسخه (VRocket.exe)](https://github.com/sirsabeti/VRocket/releases/latest/download/VRocket.exe)**
+**[⬇️ دانلود آخرین نسخه (VRocket.exe)](https://github.com/sirsabeti/VRocket/releases/latest/download/VRocket.exe)** · **[🧩 اکستنشن کروم](https://chromewebstore.google.com/detail/opdlmmpldpmmijbephineniijjaohjon)**
 
 ## VRocket چیست؟
 
@@ -193,6 +206,17 @@ VRocket کار را برعکس می‌کند: فقط برنامه‌ها و سا
 زبان برنامه به‌طور پیش‌فرض انگلیسی است؛ با دکمه‌ی **«فا»** در منوی کناری فارسی می‌شود.
 
 وقتی پنجره را ببندی، VRocket کنار ساعت ویندوز می‌ماند و کار می‌کند؛ برای باز کردنش روی آیکونش کلیک کن.
+
+## 🧩 اکستنشن کروم
+
+**[افزودن VRocket به کروم](https://chromewebstore.google.com/detail/opdlmmpldpmmijbephineniijjaohjon)** — برای هر سایت از همان نوار ابزار انتخاب کن از VPN باز شود یا مستقیم.
+
+- هر سایت با یک کلیک: **VPN**، **مستقیم** یا **خودکار** (زیردامنه‌ها هم شامل می‌شوند).
+- حالت‌ها: همه از VPN، فقط سایت‌های انتخابی، خاموش. سایت‌های `.ir` و بانک‌ها همیشه مستقیم.
+- اتصال، قطع و عوض کردن کانفیگ بدون باز کردن برنامه.
+- مرورگر **دسترسی ادمین و حالت TUN لازم ندارد**.
+
+راه‌اندازی: VRocket (نسخه‌ی 5.4.1 یا جدیدتر) را باز کن ← روی آیکون اکستنشن بزن ← **Pair with VRocket** ← در پنجره‌ی VRocket روی **«اجازه بده»** بزن.
 
 ## ❓ سؤال‌های رایج
 
